@@ -1,0 +1,22 @@
+{
+  "name": "random-defense",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "server": "node server.mjs",
+    "build": "vite build",
+    "start": "node server.mjs",
+    "test": "node test-search.mjs"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "vite": "^6.0.5"
+  },
+  "devDependencies": {}
+}
